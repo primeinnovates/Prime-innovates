@@ -1,0 +1,88 @@
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+    color:#111;
+}
+
+.hero{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.logo{
+    width:220px;
+    max-width:90%;
+    background:white;
+    padding:15px;
+    border-radius:20px;
+}
+
+.hero h1{
+    font-size:52px;
+    margin:20px 0 10px;
+}
+
+.hero p{
+    font-size:22px;
+    color:#d4af37;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+.buttons a{
+    display:inline-block;
+    margin:10px;
+    padding:14px 28px;
+    text-decoration:none;
+    border-radius:12px;
+    font-weight:bold;
+}
+
+.buttons a:first-child{
+    background:white;
+    color:black;
+}
+
+.buttons a:last-child{
+    background:#25D366;
+    color:white;
+}
+
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    font-weight:bold;
+}
+
+.contact{
+    background:#111;
+    color:white;
+}
+
+footer{
+    background:#000;
+    color:#999;
+    text-align:center;
+    padding:20px;
+}
